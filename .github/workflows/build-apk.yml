@@ -14,6 +14,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Link Godot templates and config
+        run: |
+          mkdir -p ~/.local/share ~/.config
+          rm -rf ~/.local/share/godot ~/.config/godot
+          ln -s /root/.local/share/godot ~/.local/share/godot
+          ln -s /root/.config/godot ~/.config/godot
+
       - name: Create build directory
         run: mkdir -p build
 
