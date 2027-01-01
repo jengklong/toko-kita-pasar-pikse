@@ -1,0 +1,146 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/StoreMap.gd" id="2_map"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="MapContainer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="StoreMap" type="Node2D" parent="MapContainer"]
+position = Vector2(20, 68)
+script = ExtResource("2_map")
+
+[node name="TopBar" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 48.0
+grow_horizontal = 2
+
+[node name="HBox" type="HBoxContainer" parent="TopBar"]
+layout_mode = 2
+alignment = 1
+
+[node name="CoinsLabel" type="Label" parent="TopBar/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Koin: 500"
+horizontal_alignment = 1
+
+[node name="LevelLabel" type="Label" parent="TopBar/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Lv.1"
+horizontal_alignment = 1
+
+[node name="RatingLabel" type="Label" parent="TopBar/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "★ 4.5"
+horizontal_alignment = 1
+
+[node name="StatusBanner" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 52.0
+offset_bottom = 72.0
+grow_horizontal = 2
+text = "Toko Kita: Pasar Piksel - Tahap 3"
+horizontal_alignment = 1
+
+[node name="TabPanel" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -340.0
+offset_right = -8.0
+offset_bottom = -64.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="VBox" type="VBoxContainer" parent="TabPanel"]
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="TabPanel/VBox"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="TabPanel/VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Menu"
+
+[node name="CloseBtn" type="Button" parent="TabPanel/VBox/Header"]
+custom_minimum_size = Vector2(48, 36)
+layout_mode = 2
+text = "X"
+
+[node name="Scroll" type="ScrollContainer" parent="TabPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="List" type="VBoxContainer" parent="TabPanel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BottomNav" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -56.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HBox" type="HBoxContainer" parent="BottomNav"]
+layout_mode = 2
+
+[node name="Toko" type="Button" parent="BottomNav/HBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Toko"
+
+[node name="Stok" type="Button" parent="BottomNav/HBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Stok"
+
+[node name="Staf" type="Button" parent="BottomNav/HBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Staf"
+
+[node name="Upgrade" type="Button" parent="BottomNav/HBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Upgrade"
+
+[node name="Misi" type="Button" parent="BottomNav/HBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Misi"

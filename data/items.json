@@ -1,0 +1,49 @@
+[
+  {"id": "beras_5kg", "name_id": "Beras Pulen", "name_en": "Rice 5kg", "category": "sembako", "buy_price": 40, "sell_price": 65, "shelf_capacity": 10, "unlock_level": 1, "demand": 1.3},
+  {"id": "minyak_goreng", "name_id": "Minyak Goreng", "name_en": "Cooking Oil", "category": "sembako", "buy_price": 18, "sell_price": 28, "shelf_capacity": 12, "unlock_level": 1, "demand": 1.2},
+  {"id": "gula_pasir", "name_id": "Gula Pasir", "name_en": "Granulated Sugar", "category": "sembako", "buy_price": 12, "sell_price": 20, "shelf_capacity": 14, "unlock_level": 2, "demand": 1.1},
+  {"id": "telur_ayam", "name_id": "Telur Ayam", "name_en": "Chicken Eggs", "category": "sembako", "buy_price": 20, "sell_price": 32, "shelf_capacity": 10, "unlock_level": 3, "demand": 1.4},
+  {"id": "tepung_terigu", "name_id": "Tepung Terigu", "name_en": "Wheat Flour", "category": "sembako", "buy_price": 10, "sell_price": 17, "shelf_capacity": 12, "unlock_level": 4, "demand": 0.9},
+
+  {"id": "air_mineral", "name_id": "Air Mineral", "name_en": "Mineral Water", "category": "minuman", "buy_price": 3, "sell_price": 6, "shelf_capacity": 20, "unlock_level": 1, "demand": 1.6},
+  {"id": "teh_botol", "name_id": "Teh Melati", "name_en": "Jasmine Tea", "category": "minuman", "buy_price": 4, "sell_price": 8, "shelf_capacity": 18, "unlock_level": 2, "demand": 1.4},
+  {"id": "kopi_susu", "name_id": "Kopi Susu", "name_en": "Milk Coffee", "category": "minuman", "buy_price": 7, "sell_price": 13, "shelf_capacity": 15, "unlock_level": 4, "demand": 1.3},
+  {"id": "jus_jeruk", "name_id": "Jus Jeruk", "name_en": "Orange Juice", "category": "minuman", "buy_price": 9, "sell_price": 16, "shelf_capacity": 12, "unlock_level": 6, "demand": 1.1},
+  {"id": "susu_uht", "name_id": "Susu Segar", "name_en": "Fresh Milk", "category": "minuman", "buy_price": 11, "sell_price": 19, "shelf_capacity": 12, "unlock_level": 7, "demand": 1.2},
+
+  {"id": "keripik_singkong", "name_id": "Keripik Singkong", "name_en": "Cassava Chips", "category": "camilan", "buy_price": 8, "sell_price": 15, "shelf_capacity": 15, "unlock_level": 1, "demand": 1.3},
+  {"id": "biskuit_cokelat", "name_id": "Biskuit Cokelat", "name_en": "Chocolate Biscuit", "category": "camilan", "buy_price": 10, "sell_price": 18, "shelf_capacity": 14, "unlock_level": 2, "demand": 1.2},
+  {"id": "kacang_panggang", "name_id": "Kacang Panggang", "name_en": "Roasted Peanuts", "category": "camilan", "buy_price": 9, "sell_price": 16, "shelf_capacity": 14, "unlock_level": 5, "demand": 1.0},
+  {"id": "permen_mint", "name_id": "Permen Mint", "name_en": "Mint Candy", "category": "camilan", "buy_price": 4, "sell_price": 8, "shelf_capacity": 24, "unlock_level": 6, "demand": 1.1},
+  {"id": "wafer_keju", "name_id": "Wafer Keju", "name_en": "Cheese Wafer", "category": "camilan", "buy_price": 11, "sell_price": 20, "shelf_capacity": 12, "unlock_level": 8, "demand": 1.2},
+
+  {"id": "roti_tawar", "name_id": "Roti Tawar", "name_en": "White Bread", "category": "roti", "buy_price": 12, "sell_price": 22, "shelf_capacity": 12, "unlock_level": 2, "demand": 1.2},
+  {"id": "roti_cokelat", "name_id": "Roti Isi Cokelat", "name_en": "Chocolate Bun", "category": "roti", "buy_price": 8, "sell_price": 15, "shelf_capacity": 15, "unlock_level": 4, "demand": 1.3},
+  {"id": "croissant", "name_id": "Kroisan Mentega", "name_en": "Butter Croissant", "category": "roti", "buy_price": 15, "sell_price": 26, "shelf_capacity": 10, "unlock_level": 9, "demand": 1.0},
+  {"id": "donat_gula", "name_id": "Donat Gula", "name_en": "Sugar Donut", "category": "roti", "buy_price": 7, "sell_price": 14, "shelf_capacity": 16, "unlock_level": 10, "demand": 1.2},
+  {"id": "bolu_pisang", "name_id": "Bolu Pisang", "name_en": "Banana Cake", "category": "roti", "buy_price": 20, "sell_price": 34, "shelf_capacity": 8, "unlock_level": 12, "demand": 0.9},
+
+  {"id": "pisang_cavendish", "name_id": "Pisang Manis", "name_en": "Sweet Banana", "category": "buah-sayur", "buy_price": 14, "sell_price": 24, "shelf_capacity": 12, "unlock_level": 5, "demand": 1.3},
+  {"id": "apel_merah", "name_id": "Apel Merah", "name_en": "Red Apple", "category": "buah-sayur", "buy_price": 18, "sell_price": 30, "shelf_capacity": 12, "unlock_level": 7, "demand": 1.1},
+  {"id": "tomat_segar", "name_id": "Tomat Segar", "name_en": "Fresh Tomato", "category": "buah-sayur", "buy_price": 10, "sell_price": 18, "shelf_capacity": 15, "unlock_level": 8, "demand": 1.2},
+  {"id": "wortel_organik", "name_id": "Wortel Segar", "name_en": "Fresh Carrot", "category": "buah-sayur", "buy_price": 11, "sell_price": 19, "shelf_capacity": 14, "unlock_level": 11, "demand": 1.0},
+  {"id": "bayam_hijau", "name_id": "Bayam Hijau", "name_en": "Green Spinach", "category": "buah-sayur", "buy_price": 6, "sell_price": 12, "shelf_capacity": 16, "unlock_level": 13, "demand": 1.1},
+
+  {"id": "es_krim_vanila", "name_id": "Es Krim Vanila", "name_en": "Vanilla Ice Cream", "category": "produk_beku", "buy_price": 16, "sell_price": 28, "shelf_capacity": 12, "unlock_level": 10, "demand": 1.4},
+  {"id": "nugget_ayam", "name_id": "Nugget Ayam", "name_en": "Chicken Nuggets", "category": "produk_beku", "buy_price": 25, "sell_price": 42, "shelf_capacity": 10, "unlock_level": 12, "demand": 1.3},
+  {"id": "sosis_bakar", "name_id": "Sosis Sapi", "name_en": "Beef Sausage", "category": "produk_beku", "buy_price": 22, "sell_price": 38, "shelf_capacity": 10, "unlock_level": 14, "demand": 1.2},
+  {"id": "kentang_beku", "name_id": "Kentang Goreng", "name_en": "Frozen Fries", "category": "produk_beku", "buy_price": 20, "sell_price": 35, "shelf_capacity": 10, "unlock_level": 16, "demand": 1.1},
+  {"id": "bakso_beku", "name_id": "Bakso Sapi", "name_en": "Frozen Meatballs", "category": "produk_beku", "buy_price": 24, "sell_price": 40, "shelf_capacity": 10, "unlock_level": 18, "demand": 1.2},
+
+  {"id": "sabun_mandi", "name_id": "Sabun Mandi", "name_en": "Body Soap", "category": "perawatan_diri", "buy_price": 12, "sell_price": 22, "shelf_capacity": 14, "unlock_level": 15, "demand": 1.1},
+  {"id": "sampo_herbal", "name_id": "Sampo Herbal", "name_en": "Herbal Shampoo", "category": "perawatan_diri", "buy_price": 22, "sell_price": 38, "shelf_capacity": 10, "unlock_level": 17, "demand": 1.0},
+  {"id": "pasta_gigi", "name_id": "Pasta Gigi", "name_en": "Toothpaste", "category": "perawatan_diri", "buy_price": 14, "sell_price": 25, "shelf_capacity": 14, "unlock_level": 19, "demand": 1.2},
+  {"id": "tisu_wajah", "name_id": "Tisu Wajah", "name_en": "Facial Tissue", "category": "perawatan_diri", "buy_price": 10, "sell_price": 18, "shelf_capacity": 16, "unlock_level": 20, "demand": 1.3},
+  {"id": "pewangi_pakaian", "name_id": "Pewangi Pakaian", "name_en": "Fabric Softener", "category": "perawatan_diri", "buy_price": 18, "sell_price": 32, "shelf_capacity": 12, "unlock_level": 22, "demand": 1.0},
+
+  {"id": "baterai_aa", "name_id": "Baterai AA", "name_en": "AA Batteries", "category": "elektronik_kecil", "buy_price": 15, "sell_price": 28, "shelf_capacity": 15, "unlock_level": 21, "demand": 0.9},
+  {"id": "kabel_usb", "name_id": "Kabel USB", "name_en": "USB Cable", "category": "elektronik_kecil", "buy_price": 25, "sell_price": 45, "shelf_capacity": 10, "unlock_level": 24, "demand": 1.0},
+  {"id": "lampu_led", "name_id": "Lampu LED", "name_en": "LED Bulb", "category": "elektronik_kecil", "buy_price": 20, "sell_price": 36, "shelf_capacity": 12, "unlock_level": 26, "demand": 1.1},
+  {"id": "earphone_mini", "name_id": "Earphone Mini", "name_en": "Mini Earphones", "category": "elektronik_kecil", "buy_price": 45, "sell_price": 78, "shelf_capacity": 8, "unlock_level": 28, "demand": 0.8},
+  {"id": "powerbank_mini", "name_id": "Powerbank Mini", "name_en": "Mini Powerbank", "category": "elektronik_kecil", "buy_price": 80, "sell_price": 135, "shelf_capacity": 6, "unlock_level": 30, "demand": 0.7}
+]

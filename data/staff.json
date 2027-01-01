@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cashier_1",
+    "role": "cashier",
+    "name_id": "Kasir",
+    "name_en": "Cashier",
+    "hire_cost": 150,
+    "base_speed": 1.0,
+    "base_capacity": 1,
+    "base_accuracy": 0.95
+  },
+  {
+    "id": "assistant_1",
+    "role": "assistant",
+    "name_id": "Asisten Rak",
+    "name_en": "Shelf Assistant",
+    "hire_cost": 200,
+    "base_speed": 1.0,
+    "base_capacity": 5,
+    "base_accuracy": 0.90
+  },
+  {
+    "id": "courier_1",
+    "role": "courier",
+    "name_id": "Kurir Gudang",
+    "name_en": "Warehouse Courier",
+    "hire_cost": 300,
+    "base_speed": 1.0,
+    "base_capacity": 10,
+    "base_accuracy": 0.92
+  },
+  {
+    "id": "cleaner_1",
+    "role": "cleaner",
+    "name_id": "Petugas Kebersihan",
+    "name_en": "Cleaner",
+    "hire_cost": 180,
+    "base_speed": 1.0,
+    "base_capacity": 1,
+    "base_accuracy": 0.98
+  }
+]

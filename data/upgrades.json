@@ -1,0 +1,26 @@
+[
+  {
+    "id": "floor_expansion",
+    "name_id": "Perluasan Lantai",
+    "name_en": "Floor Expansion",
+    "base_cost": 250,
+    "max_level": 10,
+    "multiplier": 1.15
+  },
+  {
+    "id": "extra_shelf",
+    "name_id": "Rak Tambahan",
+    "name_en": "Extra Shelf",
+    "base_cost": 100,
+    "max_level": 15,
+    "multiplier": 1.15
+  },
+  {
+    "id": "second_cashier",
+    "name_id": "Kasir Kedua",
+    "name_en": "Second Cashier",
+    "base_cost": 500,
+    "max_level": 1,
+    "multiplier": 1.15
+  }
+]
